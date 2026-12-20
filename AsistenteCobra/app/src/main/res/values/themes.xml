@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Cobra" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#1F8A4C</item>
+        <item name="colorPrimaryDark">#0E1A14</item>
+        <item name="colorAccent">#1F8A4C</item>
+    </style>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Asistente Cobra</string>
+    <string name="accessibility_desc">Permite que Cobra pulse botones en otras apps (llamar, enviar mensajes) solo cuando tú se lo ordenas por voz. No guarda lo que ve en pantalla.</string>
+</resources>
