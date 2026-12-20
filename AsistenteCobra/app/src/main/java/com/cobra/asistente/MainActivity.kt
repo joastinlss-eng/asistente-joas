@@ -113,7 +113,7 @@ class MainActivity : AppCompatActivity() {
             fields[key] = e
             root.addView(e)
         }
-        field("Clave de API de Claude (o deja vacía si usas tu servidor)", "apiKey", true)
+        field("Clave de API (Claude o Gemini; vacía si usas tu servidor)", "apiKey", true)
         field("Dirección del servidor (por defecto la API de Anthropic)", "baseUrl")
         field("Modelo", "model")
         field("Clave de la API de rutas de Google (opcional, para el tiempo estimado)", "routesKey", true)
