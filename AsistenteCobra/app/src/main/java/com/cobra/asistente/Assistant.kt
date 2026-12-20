@@ -232,7 +232,8 @@ class Assistant(private val ctx: Context, private val onPhase: (Phase) -> Unit) 
 
     private fun shortError(e: Exception): String = when {
         e is java.net.UnknownHostException || e is java.net.SocketTimeoutException -> "no hay conexión a internet."
-        e.message?.contains("HTTP 401") == true -> "revisa tu clave de API."
+        e.message?.contains("HTTP 401") == true || e.message?.contains("API key not valid") == true -> "revisa tu clave de API."
+        e.message?.contains("HTTP 429") == true -> "se acabó el límite gratis por ahora, espera un minuto."
         else -> (e.message ?: "error desconocido").take(100)
     }
 
